@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boda de Isaac & Sol | 17 de Abril de 2027</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="bevel-inner-frame">
+                <p class="subtitle">¡Nos casamos!</p>
+                <h1 class="couple-names">Isaac <span>&</span> Sol</h1>
+                <div class="divider"></div>
+                <p class="wedding-date">17 de Abril de 2027</p>
+                <p class="wedding-location">Acámbaro, Guanajuato</p>
+                <a href="#detalles" class="btn-primary">Ver Detalles</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="intro-section">
+        <div class="container">
+            <div class="quote-card">
+                <blockquote class="quote">
+                    "El amor no consiste en mirarse el uno al otro, sino en mirar juntos en la misma dirección."
+                </blockquote>
+                <p class="intro-text">
+                    Con la bendición de Dios y de nuestros padres, tenemos el honor de invitarlos a celebrar el inicio de nuestra vida juntos.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="detalles" class="details-section">
+        <div class="container">
+            <h2 class="section-title">Itinerario del Evento</h2>
+            <p class="section-subtitle">Acompáñanos en este día tan especial</p>
+
+            <div class="cards-grid">
+                <article class="event-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2L12 7M9.5 4.5L14.5 4.5M5 21V11L12 7L19 11V21M9 21V15H15V21" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Ceremonia Religiosa</h3>
+                    <p class="time">3:00 PM</p>
+                    <p class="venue">Parroquia / Templo en Acámbaro</p>
+                    <p class="address">Acámbaro, Guanajuato, México.</p>
+                    <a href="https://maps.google.com/?q=Acambaro,+Guanajuato" target="_blank" rel="noopener noreferrer" class="btn-secondary">Ver Ubicación</a>
+                </article>
+
+                <article class="event-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M8 21H16M12 15V21M17 3H7L6 9C6 12.3137 8.68629 15 12 15C15.3137 15 18 12.3137 18 9L17 3Z" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Recepción & Fiesta</h3>
+                    <p class="time">6:00 PM</p>
+                    <p class="venue">Salón San Sebastián</p>
+                    <p class="address">Acámbaro, Guanajuato, México.<br><small>(Dirección exacta por confirmar)</small></p>
+                    <a href="https://maps.google.com/?q=Salon+San+Sebastian+Acambaro,+Guanajuato" target="_blank" rel="noopener noreferrer" class="btn-secondary">Ver en Mapa</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="dresscode-section">
+        <div class="container">
+            <div class="dresscode-card">
+                <h2 class="section-title">Código de Vestimenta</h2>
+                <p class="dresscode-type">Etiqueta Rigurosa / Formal</p>
+                <p class="dresscode-note">Nos encantaría que formaras parte de la armonía visual de nuestra boda. Te sugerimos evitar el color blanco y tonos reservados para la novia.</p>
+                
+                <div class="palette-container">
+                    <span class="color-dot color-1" title="Verde Olivo Oscuro"></span>
+                    <span class="color-dot color-2" title="Verde Salvia"></span>
+                    <span class="color-dot color-3" title="Rosa Viejo"></span>
+                    <span class="color-dot color-4" title="Rosa Pastel"></span>
+                    <span class="color-dot color-5" title="Rosa Rubor"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rsvp" class="rsvp-section">
+        <div class="container">
+            <div class="rsvp-box">
+                <h2 class="section-title">Confirma tu Asistencia</h2>
+                <p class="section-subtitle">Por favor confírmanos antes del 17 de Marzo de 2027</p>
+                
+                <<form action="mailto:isaacrivi72@gmail.com?subject=Confirmación%20Boda%20Isaac%20y%20Sol" method="POST" enctype="text/plain" class="rsvp-form">>
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. Familia Pérez García" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="asistencia">¿Nos acompañarás?</label>
+                            <select id="asistencia" name="asistencia" required>
+                                <option value="" disabled selected>Selecciona una opción</option>
+                                <option value="si">¡Sí, ahí estaremos!</option>
+                                <option value="no">Lamentablemente no podremos asistir</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="invitados">Número de Personas</label>
+                            <select id="invitados" name="invitados" required>
+                                <option value="1">1 Persona</option>
+                                <option value="2">2 Personas</option>
+                                <option value="3">3 Personas</option>
+                                <option value="4">4 Personas</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje para los novios (Opcional)</label>
+                        <textarea id="mensaje" name="mensaje" rows="3" placeholder="Escribe tus buenos deseos..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Enviar Confirmación</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <h2 class="footer-names">Isaac & Sol</h2>
+            <p class="footer-date">17 . 04 . 2027</p>
+            <p class="footer-place">Acámbaro, Guanajuato</p>
+        </div>
+    </footer>
+
+</body>
+</html>
